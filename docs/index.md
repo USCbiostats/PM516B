@@ -1,5 +1,5 @@
 # PM516B — Biostatistical Consulting (Practicum)
-Summer 2026
+Spring 2027
 
 ## Overview
 
